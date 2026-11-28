@@ -1,0 +1,128 @@
+TÍTULO: Estado de la infraestructura vial y crecimiento económico del departamento de Nariño, 2015–2025
+
+AUTORES: Amanda Lucia Madroñero Muñoz (ORCID: 0009-0006-2836-7842); Jhon Alexander Muñoz López (ORCID: 0009-0006-1038-6527)
+
+INSTITUCIÓN: Programa de Economía, Facultad de Ciencias Económicas y Administrativas, Universidad de Nariño
+
+TIPO: Seminario de Investigación Regional 2 · Artículo final · Noviembre de 2026
+
+---
+RESUMEN
+La infraestructura vial incide en los costos de transporte, el acceso a mercados y la productividad, pero la evidencia disponible para Nariño se ha concentrado en la inversión y no en el estado de la red. Este artículo analiza la asociación entre el estado de la infraestructura vial y el crecimiento económico del departamento durante 2015–2025, con un diseño cuantitativo, no experimental y longitudinal, unidad departamento-año y datos secundarios de DANE, INVÍAS y la Gobernación de Nariño. Se confrontan tres enfoques: correlaciones de Pearson y Spearman con inferencia exacta por permutación e intervalos de Fisher; una regresión parsimoniosa con errores robustos de Newey-West; y un panel municipal con efectos fijos, condicionado a la disponibilidad de series comparables. Los resultados verificados indican que la red suma 7.627 km, de los cuales la red primaria a cargo de INVÍAS representa 768 km (10,1 %), y que con 9 a 11 observaciones anuales solo son detectables al 5 % correlaciones con |r| ≥ 0,60. Las series armonizadas de estado vial y de PIB real departamental 2015–2025 no están cerradas, por lo que no se reporta una estimación del efecto de las vías; se presentan las salidas estructuradas que se completarán con esas series.
+
+PALABRAS CLAVE: infraestructura vial; estado de la red vial; crecimiento económico; PIB departamental; Nariño.
+CLASIFICACIÓN JEL: H54, O18, R11.
+
+---
+1. INTRODUCCIÓN
+La conectividad terrestre condiciona el acceso de las unidades productivas a los mercados y el de las personas a los servicios. La teoría del crecimiento endógeno modela los servicios públicos productivos como complemento del capital privado (Barro, 1990), y la evidencia temprana asoció el capital público con la productividad (Aschauer, 1989). Trabajos posteriores sostienen que importan tanto la cantidad como la calidad de la infraestructura (Calderón & Servén, 2004) y advierten que una asociación agregada puede reflejar causalidad inversa, pues una economía que crece también demanda y financia infraestructura (Ramírez-Giraldo & Esfahani, 1999).
+
+En Colombia, la infraestructura vial se ha estudiado por su papel en la movilización de carga y en los costos de transporte (Pérez Valbuena, 2005). Para Nariño existe un antecedente cuantitativo sobre inversión vial y crecimiento (Tobar-Insuasty, 2024). Ese antecedente mide recursos invertidos; el presente artículo se concentra en la condición de la red, que no equivale a la inversión ni a los kilómetros disponibles. La distinción entre inversión, cobertura y estado orienta la selección de variables, la lectura de las fuentes oficiales y los límites de interpretación.
+
+El aporte es triple. En lo conceptual, separa la condición de la red de la inversión y de la extensión, dimensiones que suelen tratarse de forma conjunta al hablar de infraestructura. En lo empírico, ofrece una caracterización ordenada de la información oficial disponible para Nariño y de sus límites de cobertura. En lo metodológico, declara desde el diseño qué puede y qué no puede inferirse con una serie anual corta, en lugar de ajustar la interpretación a los resultados que se obtengan. La literatura muestra que los resultados dependen del indicador, la escala, el horizonte y la estrategia de identificación, y que la causalidad inversa constituye la controversia principal.
+
+---
+2. JUSTIFICACIÓN
+La justificación se sustenta en tres planos. En el plano teórico, la relación entre infraestructura y crecimiento tiene fundamentos formales (Barro, 1990) y una controversia empírica no resuelta sobre magnitud, signo e identificación (Aschauer, 1989; Ramírez-Giraldo & Esfahani, 1999). Dentro de esa controversia, la dimensión de calidad ha recibido menos atención que la de cantidad o gasto (Calderón & Servén, 2004). Medir directamente la condición de la red permite contrastar un mecanismo específico: una vía en mal estado eleva el costo y el tiempo de transporte aunque su extensión permanezca constante.
+
+En el plano empírico, la literatura microeconómica sobre caminos rurales documenta efectos sobre costos de transporte, producción agrícola, pobreza y movilidad laboral (Khandker et al., 2009; Asher & Novosad, 2020), mientras que los estudios agregados difieren en indicadores y escalas. Para Nariño, el antecedente disponible estima la relación entre inversión vial y crecimiento (Tobar-Insuasty, 2024) y no examina la condición de la red. La brecha que se acota consiste en medir el estado de la red por categoría y compararlo con el PIB real y su composición, con una declaración explícita de los límites de cobertura de cada fuente.
+
+En el plano regional, Nariño aportó 1,51 % del PIB nacional a precios corrientes en 2024 preliminar, ocupó el puesto 18 entre 33 entidades territoriales y participó con 11,2 % en el PIB de la región Pacífica (DANE, 2025). La red vial del departamento se distribuye en 768 km de red primaria (10,1 %), 1.371 km de red secundaria (18,0 %) y 5.488 km de red terciaria (72,0 %), según las longitudes reportadas por Tobar-Insuasty (2024). Esa composición indica que la mayor parte de los caminos que conectan veredas y cabeceras con los corredores principales no es la que reporta el indicador nacional de estado de la red primaria. El Plan de Desarrollo Departamental 2024–2027 (Gobernación de Nariño, 2024) forma parte de los instrumentos de planeación que reconocen necesidades viales del territorio.
+
+La pertinencia metodológica complementa lo anterior. Las series departamentales anuales son cortas y presentan cifras preliminares en los años recientes, condiciones que limitan la potencia de las pruebas. Reportar de antemano el umbral mínimo de correlación detectable, la distinción entre meta y ejecución y el estado de la auditoría de fuentes reduce el riesgo de atribuir a la infraestructura resultados que provienen del tamaño muestral, de rupturas de medición o de datos incompletos.
+
+---
+3. PROBLEMA DE INVESTIGACIÓN
+3.1 Delimitación y pregunta central
+El problema se delimita al departamento de Nariño, al periodo 2015–2025 y a la relación entre la condición observable de la red vial y el desempeño económico medido por el PIB real. La condición de la red es la variable de interés, distinta de la inversión y de la extensión. La información oficial disponible presenta dos restricciones: el reporte de INVÍAS describe la red primaria a su cargo y no el total departamental, y las series armonizadas de estado vial y de PIB real 2015–2025 requieren verificación. La pregunta central es: ¿cómo se relaciona el estado de la infraestructura vial con el crecimiento económico del departamento de Nariño durante 2015–2025?
+
+3.2 Objetivos
+El objetivo general es analizar la relación entre el estado de la infraestructura vial y el crecimiento económico de Nariño en 2015–2025 mediante indicadores de condición de la red y de desempeño económico. Los objetivos específicos son:
+• OE1. Caracterizar la evolución del estado, la cobertura, el mantenimiento y el mejoramiento de la red vial.
+• OE2. Analizar el comportamiento del PIB, su tasa de crecimiento y las principales actividades económicas.
+• OE3. Formular lineamientos para la planeación vial departamental, derivados exclusivamente de la evidencia de OE1, OE2 y de la contrastación de la hipótesis general.
+
+3.3 Hipótesis y supuestos
+La hipótesis general (H1) postula que, en 2015–2025, mejores condiciones observables de la red vial se asocian positivamente con el crecimiento del PIB real departamental; la hipótesis nula (H0) plantea ausencia de asociación estadísticamente significativa. Se trata de hipótesis de asociación, no de causalidad. Las proposiciones de OE1 y OE2 son descriptivas y solo H1 se contrasta estadísticamente. La hipótesis asociada a OE3 no se formula a priori, porque los lineamientos se derivan del análisis y no lo anticipan.
+
+El supuesto central es que los indicadores oficiales de estado vial constituyen una aproximación válida, aunque parcial, de la condición real de la red. El supuesto operativo es que las series pueden armonizarse sin rupturas no documentadas. Si alguno de los dos no se sostiene, se reportará como limitación y no se corregirá a posteriori.
+
+---
+4. MARCO TEÓRICO
+4.1 Servicios públicos productivos y crecimiento endógeno
+Barro (1990) introduce el gasto público como insumo productivo que complementa al capital privado en un modelo de crecimiento endógeno. En ese marco, un servicio público productivo, como el transporte, eleva el producto marginal del capital privado y puede modificar la tasa de crecimiento de largo plazo. La proposición es general: no identifica el efecto de una carretera específica ni distingue entre la existencia de la infraestructura y su condición de servicio. Su implicación para este estudio es que la dirección esperada de la asociación es positiva (H1), pero la magnitud y el horizonte dependen de factores que el modelo no especifica.
+
+Aschauer (1989) estima la relación entre capital público y productividad con series agregadas y encuentra una asociación positiva y elevada. Los resultados de esa literatura inicial se discutieron por su exposición a la regresión espuria y a la causalidad inversa. Granger y Newbold (1974) muestran que regresar series con tendencia común puede generar relaciones estadísticamente significativas sin contenido económico. La consecuencia metodológica es trabajar con tasas de variación o diferencias y no con niveles.
+
+4.2 Cantidad, calidad y condición de la infraestructura
+Calderón y Servén (2004) distinguen el acervo de infraestructura de su calidad y relacionan ambos con crecimiento e ingreso en un panel internacional. La distinción es pertinente para Nariño porque la extensión de la red puede permanecer constante mientras su condición cambia por deterioro, mantenimiento o mejoramiento. Un indicador de extensión no captura esa variación; un indicador de estado sí.
+
+4.3 Costos de transporte y acceso a mercados
+El mecanismo que conecta la condición de la red con la actividad económica opera por los costos de transporte, el tiempo de desplazamiento y la confiabilidad del servicio. Pérez Valbuena (2005) vincula la infraestructura vial con los costos de transporte y la movilización de carga en Colombia. Un tramo en mal estado aumenta el costo por tonelada-kilómetro, reduce la velocidad y eleva el riesgo de interrupción, con efectos sobre los productores que dependen de la accesibilidad, en particular en la red terciaria.
+
+4.4 Endogeneidad y causalidad inversa
+La controversia principal es la identificación. Ramírez-Giraldo y Esfahani (1999) subrayan la relación entre infraestructura y crecimiento junto con los problemas de endogeneidad que la acompañan: una economía que crece genera ingresos fiscales y demanda de transporte que financian y justifican nuevas obras. A ello se suman variables omitidas y choques comunes, como el ciclo nacional, el clima y los precios de las ramas productivas.
+
+El diseño responde a este problema con tres decisiones: el uso de rezagos del estado vial (t−1 y t−2), la inclusión del crecimiento nacional como control del ciclo común y la interpretación de los resultados como asociación. Esas decisiones reducen, pero no eliminan, la causalidad inversa; la identificación causal requeriría un evento de intervención, un instrumento válido o unidades de control que no están disponibles a escala departamental.
+
+4.5 Inversión, cobertura y estado: la brecha que se acota
+Se distinguen tres conceptos. La inversión son los recursos destinados a construir, mantener o mejorar vías. La cobertura es la extensión de la red. El estado es la condición física y funcional que determina su aptitud de servicio. Tobar-Insuasty (2024) aborda la inversión en Nariño; los reportes de INVÍAS (s. f.) describen la condición de la red primaria a su cargo. La brecha que se acota consiste en medir directamente la condición y compararla con el PIB y su composición, diferenciando las redes primaria, secundaria y terciaria y reconociendo que el reporte de INVÍAS no equivale al total departamental.
+
+De esta discusión se derivan tres implicaciones para el estudio: (i) la variable explicativa es el estado y no el gasto; (ii) la cobertura se reporta como contexto y no como sustituto del estado; y (iii) las metas de los planes no se tratan como obras ejecutadas.
+
+---
+5. ESTADO DEL ARTE Y CONFRONTACIÓN DE ENFOQUES METODOLÓGICOS
+La literatura se agrupa en tres familias según su escala y su estrategia de identificación. La primera comprende los análisis agregados de series de tiempo y de corte transversal entre países. La segunda familia reúne los estudios microeconómicos y cuasiexperimentales sobre caminos rurales. La tercera familia corresponde a Colombia y a Nariño: Pérez Valbuena (2005) analiza el transporte vial y la movilización de carga, y Tobar-Insuasty (2024) estudia cuantitativamente la inversión vial y el crecimiento del departamento. Ambos antecedentes se centran en carga o en inversión, no en la condición de la red.
+
+Del estado del arte se desprenden seis estrategias posibles. Tres resultan operables con los datos de Nariño: (M1) correlación bivariada con inferencia exacta; (M2) regresión parsimoniosa de series de tiempo con errores robustos a heterocedasticidad y autocorrelación; y (M3) panel municipal con efectos fijos de municipio y año. Las otras tres (VAR o cointegración, diferencia en diferencias o control sintético, y variables instrumentales) se descartan por exigencias de datos que la información disponible no satisface.
+
+---
+6. METODOLOGÍA
+El diseño es cuantitativo, no experimental, longitudinal y descriptivo-correlacional. El ámbito geográfico es el departamento de Nariño y el temporal es 2015–2025 (11 años). La unidad principal es el departamento-año. La escala municipal es una alternativa condicionada a que existan series viales y económicas comparables por municipio y año.
+
+El estado vial se mide como porcentaje de kilómetros en estado bueno, incluyendo muy bueno si la fuente usa cinco categorías. El crecimiento se calcula sobre la serie real de DANE. Como indicador alternativo se emplean los kilómetros en buen estado en lugar del porcentaje.
+
+La estrategia es secuencial: descripción primero y estimación después. En M1 se calculan correlaciones de Pearson y Spearman entre g_t y el estado vial E_t−k, con k = 0, 1, 2, junto con intervalos de confianza de Fisher y valores p exactos por permutación. En M2 se estima la regresión parsimoniosa g_t = α + β E_{t−k} + γ g^COL_t + ε_t con errores Newey-West. En M3, si existen series municipales comparables, se estima el panel con efectos fijos de municipio y año.
+
+Con 11 observaciones anuales, la correlación y la regresión simple son las técnicas coherentes con la pregunta y con los datos. El nivel de significancia de referencia es 0,05, pero se reportan el coeficiente, el intervalo y n, sin reducir el análisis a un umbral.
+
+---
+7. RESULTADOS
+Esta sección reporta los hallazgos verificados en fuentes oficiales o en la literatura, los diagnósticos de diseño que dependen del tamaño muestral y las salidas estructuradas de cada enfoque. Las series anuales 2015–2025 de estado vial y de PIB real departamental no están armonizadas a la fecha de redacción; por esa razón no se reportan coeficientes de la relación vial–crecimiento, y las celdas correspondientes figuran como pendientes. No se imputan ni se simulan cifras.
+
+7.1 Estructura de la red vial de Nariño
+La red primaria a cargo de INVÍAS suma 768 km (10,1 %), la secundaria 1.371 km (18,0 %) y la terciaria 5.488 km (72,0 %), para un total de 7.627 km. Estas longitudes provienen de Tobar-Insuasty (2024), quien las reporta a partir de la Subsecretaría de Tránsito y Transporte Departamental, y se consideran datos de fuente secundaria que deben contrastarse con la fuente primaria. Un indicador de estado construido solo con el reporte de INVÍAS describe una décima parte de la red, mientras que la mayor parte de los caminos que conectan veredas y cabeceras con los corredores queda fuera.
+
+7.2 Indicadores económicos verificados
+PIB de Nariño a precios corrientes 2024 preliminar: 25.835 miles de millones de pesos (DANE, 2025). Participación en el PIB nacional: 1,51 %. Posición entre 33 entidades territoriales: 18.º. Participación en el PIB de la región Pacífica: 11,2 %. Variación real del PIB de Nariño 2023 preliminar: −0,1 % (DANE, 2024). Variación real del PIB nacional 2024 preliminar: 1,6 %. Variación real del PIB de la región Pacífica 2024 preliminar: 2,1 %.
+
+7.3 Potencia estadística y sensibilidad del diseño
+Con 11 observaciones, solo correlaciones de al menos 0,60 resultan significativas al 5 %; con 9, el umbral sube a 0,67. Si la correlación poblacional fuera 0,5, la probabilidad de detectarla estaría entre 27 % y 34 %, por debajo del 80 % usual. En consecuencia, no rechazar H0 no probaría ausencia de efecto.
+
+7.4 Auditoría de disponibilidad de la información
+DANE: PIB real, crecimiento y valor agregado por actividad 2015–2025 — estado parcial (puntos 2023 y 2024 verificados). INVÍAS: estado anual de la red primaria a su cargo — por verificar (no generalizar a secundaria y terciaria). Gobernación de Nariño: red secundaria y terciaria, mantenimiento, mejoramiento — por verificar. Literatura: revisada (15 referencias en el borrador).
+
+7.5 Resultados por enfoque metodológico
+Las Tablas 10 a 12 fijan el formato de reporte de cada enfoque. Las celdas "Pendiente" se completan una vez que las series de estado vial y de PIB real superen la armonización; ninguna de ellas contiene un valor estimado.
+
+---
+8. DISCUSIÓN
+La evidencia verificada respalda tres proposiciones. La primera es que la cobertura de la fuente de estado vial más accesible es parcial: la red primaria a cargo de INVÍAS representa 10,1 % de los 7.627 km, y 72,0 % corresponde a la red terciaria. La segunda es que el diseño tiene baja capacidad de detección: con 9 a 11 observaciones, la probabilidad de detectar una correlación poblacional de 0,5 es de 27 % a 34 %. La tercera es que el PIB departamental responde a ramas con dinámicas propias.
+
+Una correlación no significativa en M1 o M2 es compatible con ausencia de asociación y con asociación no detectada, y el diseño no distingue entre ambas explicaciones. En ningún caso la inferencia sobre el efecto de las vías iría más allá de la asociación, porque ninguno de los tres enfoques resuelve la causalidad inversa de manera directa; los rezagos de t−1 y t−2 la atenúan sin eliminarla.
+
+---
+9. CONCLUSIONES
+En lo empírico, la evidencia verificada muestra que Nariño cuenta con una red de 7.627 km en la que la red primaria a cargo de INVÍAS equivale a 10,1 %, la secundaria a 18,0 % y la terciaria a 72,0 %, y que su PIB representa 1,51 % del nacional, con 11,2 % de la región Pacífica en 2024 preliminar. La información oficial de estado vial identificada describe una fracción menor de la red. Las series armonizadas de estado vial y de PIB real 2015–2025 no están cerradas, por lo que el estudio no estima el efecto de las vías ni contrasta H1.
+
+En lo conceptual, el artículo establece que inversión, cobertura y estado son dimensiones distintas de la infraestructura vial.
+
+En lo metodológico, con 9 a 11 observaciones, solo correlaciones con |r| ≥ 0,60 son detectables al 5 %, y la probabilidad de detectar una correlación poblacional de 0,5 se ubica entre 27 % y 34 %. En consecuencia, no rechazar H0 no equivaldría a ausencia de efecto.
+
+En cuanto al tercer objetivo, los lineamientos que se derivan de la evidencia expuesta, y no de resultados de estimación, son cuatro:
+(i) producir y publicar series anuales comparables de estado vial para las redes secundaria y terciaria, que constituyen 90,0 % de la extensión;
+(ii) distinguir en los informes de gestión las metas planeadas de las obras ejecutadas;
+(iii) documentar cambios de metodología y de clasificación para evitar rupturas no identificables;
+(iv) habilitar series municipales comparables, que ampliarían la potencia de los análisis.
+
+El estudio presenta cuatro limitaciones: la cobertura parcial de la fuente de estado vial, la longitud de la serie, el carácter preliminar de las cifras recientes y la naturaleza secundaria de las longitudes de red. Una línea de trabajo futura consiste en completar las salidas de las Tablas 10 a 13 con las series armonizadas y evaluar la escala municipal.
